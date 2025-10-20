@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de ecuaciones</title>
+</head>
+<body>
+  <h1>Resolver ecuaciones</h1>
+  <p>Escribe una ecuación de primer o segundo grado. Ejemplos:</p>
+  <ul>
+    <li><code>2x^2 + 3x - 5 = 0</code></li>
+    <li><code>3x + 5 = 2x - 7</code></li>
+  </ul>
+
+  <input type="text" id="ecuacion" placeholder="Escribe tu ecuación aquí" size="50">
+  <br><br>
+  <button onclick="resolverEcuacion()">Resolver</button>
+
+  <h2>Resultado:</h2>
+  <p id="resultado"></p>
+
+  <script src="ecuaciones.js"></script>
+</body>
+</html>
